@@ -47,8 +47,8 @@ https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 http://186.33.0.57:8000/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IpInp05.png" group-title="News" tvg-chno="24",Telecibao
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="General" tvg-chno="25",Luna TV Canal 53 (720p)
-https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="General" tvg-chno="25",Luna TV (720p)
+https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="General" tvg-chno="26",Ame 47 (576p)
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSrYxu3rj-wa2XUnpD8VCcuzzZ4Q5qIs6U_MOe_XMzsg&s=10" group-title="News" tvg-chno="27",RNN 27
