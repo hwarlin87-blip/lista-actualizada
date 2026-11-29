@@ -93,8 +93,8 @@ https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/EOsMGLeewhM/hqdefault.jpg" group-title="General" tvg-chno="47",Caoba TV Radio (720p) [Not 24/7]
 https://host.streamingnation.live:3940/live/caobatvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/XjGb2UM.png" group-title="News" tvg-chno="48",Carivision (1080p) [Geo-blocked]
-https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjGb2UM.png" group-title="News" tvg-chno="48",Carivision 
+http://45.5.118.152:8000/play/a0c8/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DEUR7mB.png" group-title="General" tvg-chno="49",Cascara TV (720p)
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/GrufPDUXWQg/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-BIAC6AKKAgwIABABGEkgQSh_MA8=&rs=AOn4CLCbWxjR1KMTDhcsx6Q1BeL1gC1HPA" group-title="General" tvg-chno="50",Cenovision HD (720p)
