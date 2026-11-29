@@ -86,7 +86,7 @@ http://nexusconnects.org:80/play/live.php?mac=00:1B:79:45:46:AC&stream=1091742&e
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JO5yuNC.png" group-title="General" tvg-chno="43",Canal DTV (720p)
 http://45.5.118.152:8000/play/a02n/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/puOrL7B.jpg" group-title="Entertainment" tvg-chno="44",Multivision
-https://live20.bozztv.com/akamaissh101/ssh101/canalmulti24/chunks.m3u8
+http://45.5.118.152:8000/play/a03r/index.m3u8
 #EXTINF:-1 tvg-logo="https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png" group-title="General" tvg-chno="45",Canalda 26 HD [Not 24/7]
 https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/isXlMAh.png" group-title="General" tvg-chno="46",Cananga TV (720p)
