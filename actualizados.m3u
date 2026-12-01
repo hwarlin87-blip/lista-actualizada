@@ -546,4 +546,4 @@ https://cdn4.hostlagarto.com:8081/static/canal18hd/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/762_Yunavision.jpg" group-title="Sin grupo" tvg-chno="273",Yunavision | DO
 https://ss9.domint.net:3036/yv_str/yunavision/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/763_Zol_106_5_FM.jpg" group-title="Sin grupo" tvg-chno="274",Zol 106.5 FM | DO
-https://ss3.domint.net:3108/zol_str/vzol/playlist.m3u8?PlaylistM3UCL
+http://190.112.202.42:8000/play/a03a/index.m3u8
