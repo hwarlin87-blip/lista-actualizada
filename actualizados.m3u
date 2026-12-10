@@ -534,7 +534,7 @@ https://ss5.domint.net:3188/tni_str/tni51/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/707_TV_Cotui.jpg" group-title="Sin grupo" tvg-chno="267",TV Cotui | DO
 https://vdo2.streamgato.us:3095/live/tvcotuilive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/757_TV_Montana.jpg" group-title="Sin grupo" tvg-chno="268",TV MontaÃ±a | DO
-https://ss5.domint.net:3064/tvm_str/montanatv/playlist.m3u8?PlaylistM3UCL
+https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/758_TV_Plata.jpg" group-title="Sin grupo" tvg-chno="269",TV Plata | DO
 https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/algo-media.png" group-title="General" tvg-chno="270",Algo Media TV (720p) [Not 24/7]
