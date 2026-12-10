@@ -530,7 +530,7 @@ https://ss6.domint.net:2940/a1_str/a1tv/manifest.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/755_Television_del_Este.png" group-title="Sin grupo" tvg-chno="265",TelevisiÃ³n del Este | DO
 http://cm.hostlagarto.com:8081/ESTV/estv.myStream/playlist.m3u8?fluxustv.m3u8&PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/756_TNI_51.jpg" group-title="Sin grupo" tvg-chno="266",TNI 51 | DO
-https://ss5.domint.net:3188/tni_str/tni51/playlist.m3u8?PlaylistM3UCL
+https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/707_TV_Cotui.jpg" group-title="Sin grupo" tvg-chno="267",TV Cotui | DO
 https://vdo2.streamgato.us:3095/live/tvcotuilive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/757_TV_Montana.jpg" group-title="Sin grupo" tvg-chno="268",TV MontaÃ±a | DO
