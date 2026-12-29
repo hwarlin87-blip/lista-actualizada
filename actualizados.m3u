@@ -3,9 +3,9 @@
 https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCxs5eD01E4vNOtIKcNs2A0vijb8eRYK-OXyqUm1jRkw&amp;s" group-title="News" tvg-chno="2",Teleantillas 2
 http://186.33.0.57:8000/play/a00v/index.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208343.jpg" group-title="Entertainment" tvg-chno="3",Turismo HD (720p)
-http://45.130.161.15:8000/play/a025/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3AqCAji.png" group-title="General" tvg-chno="4",Canal 4 RD (1080p)
+#EXTINF:-1 tvg-logo="https://brandemia.org/sites/default/files/sites/default/files/nuevo_logo_axn.jpg" group-title="Entertainment" tvg-chno="3",AXN HD 
+http://91.235.165.117:8002/play/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3AqCAji.png" group-title="General" tvg-chno="4",RTVD 4 
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/6O8jMOWeXAyamLOOHvOxYJmyG4IS8vHnmpp_yJzZ5CRVY-yCdPp6MgqKR0-8erTc-PRJ__LfE8jw681e1OoTPQ" group-title="News" tvg-chno="5",Telemicro
 http://201.207.54.159:8000/play/a04p/index.m3u8
@@ -32,28 +32,28 @@ http://201.207.54.159:8000/play/a0cg/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="16",TCM
 http://38.137.192.250:8000/play/a021
 #EXTINF:-1 tvg-logo="https://atreseries.atresmedia.com/public/img/atreseries/apple-touch-icon-180x180.png" group-title="General" tvg-chno="17",A3 Series
-http://147.75.122.125:8000/play/a01s/index.m3u8
+http://200.115.120.1:8000/play/ca0101/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="General" tvg-chno="18",Alcarrizos TV (720p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8_cCyWrzr4RuizAoImuBh2pLRMd1zw82VmheL7NapjA&s" group-title="News" tvg-chno="19",Cinevision 19
 https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/chunklist_w1225931800.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/a2YX1oj.jpg" group-title="Entertainment" tvg-chno="20",TVS (540p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/a2YX1oj.jpg" group-title="Entertainment" tvg-chno="20",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="Entertainment" tvg-chno="21",Antena 21 (480p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="Entertainment" tvg-chno="21",Antena 21 
 https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KWvVLhc.png" group-title="General" tvg-chno="22",Altanto TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KWvVLhc.png" group-title="General" tvg-chno="22",Altanto TV 
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="23",Animal Planet
 http://186.33.0.57:8000/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IpInp05.png" group-title="News" tvg-chno="24",Telecibao
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="General" tvg-chno="25",Luna TV (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="General" tvg-chno="25",Luna TV 
 https://stream.lunatv.do/hls/prueba.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="General" tvg-chno="26",Ame 47 (576p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="General" tvg-chno="26",Ame 47 
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSrYxu3rj-wa2XUnpD8VCcuzzZ4Q5qIs6U_MOe_XMzsg&s=10" group-title="News" tvg-chno="27",RNN 27
 https://live.obitv.com.do/canal27/hls/1_2/index.m3u8?tkn=1083493132
-#EXTINF:-1 tvg-logo="https://i.imgur.com/I2wRq88.png" group-title="Shop" tvg-chno="28",Bajo Techo TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I2wRq88.png" group-title="Shop" tvg-chno="28",Bajo Techo TV 
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs3wQtY1EgkYKjO1IGgLDRNlngadoOLslM3zVZaNx_8g&amp;s=10" group-title="News" tvg-chno="29",Teleuniverso 29
 http://45.186.106.194:9999/play/a036/index.m3u8
