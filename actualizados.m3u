@@ -43,7 +43,7 @@ https://imagenuniversaltv.net:3741/live/tvslive.m3u8
 https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KWvVLhc.png" group-title="General" tvg-chno="22",Altanto TV (1080p) [Not 24/7]
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QpnctoU.png" group-title="General" tvg-chno="23",Telefuturo (480p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="23",Animal Planet
 http://186.33.0.57:8000/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IpInp05.png" group-title="News" tvg-chno="24",Telecibao
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
