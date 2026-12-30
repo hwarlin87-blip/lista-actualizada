@@ -1,33 +1,15 @@
 # Reporte
 
-30/12/2026 13:43 UTC
+30/12/2026 14:19 UTC
 
 - Canales: 274
-- Funcionando: 184
+- Funcionando: 201
 - Sin confirmar: 3
-- Cambiados: 14
-- Caídos sin reemplazo: 73
-
-## Cambiados
-
-- Guaymate TV (720p) [Not 24/7]
-- HTV Live (1080p) [Not 24/7]
-- La Voz de Jesus HD (720p)
-- Larivision TV
-- Nexxo TV (720p) [Not 24/7]
-- Super7FM (720p)
-- Super Digital TV (1080p) [Not 24/7]
-- Telenews TV
-- Tom And Jerry (720p)
-- Tu Musica HD (1080p) [Not 24/7]
-- Turismo RDTV (720p)
-- TV Cotui Canal 31 (1080p) [Not 24/7]
-- TV Montana Canal 10 (1080p) [Not 24/7]
-- Villa Altagracia TV (1080p) [Not 24/7]
+- Cambiados: 0
+- Caídos sin reemplazo: 70
 
 ## Sin reemplazo
 
-- Teleuniverso 29
 - Disney Channel Latin America Panregional HD (1080p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
@@ -44,14 +26,12 @@
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
 - Supremateve (720p) [Not 24/7]
-- Tele Ola 44 (576i) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
 - TV Canal Sur (1080p)
 - TV Daja (1080p) [Not 24/7]
-- TV Ã‰xitos (720p)
 - TVN24 (720p)
 - Zinc Nombre TV (720p) [Not 24/7]
 - Rewind TV âœª | CL
