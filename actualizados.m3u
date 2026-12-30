@@ -67,8 +67,8 @@ https://cdnfox.hostlagarto.com/bocachicatv/tracks-v1a1/mono.m3u8
 http://177.53.153.21:8000/play/a14c/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="Movies" tvg-chno="34",Boreal (720p) [Not 24/7]
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRffGV7U7Kwih_uWm0WNwriVcjDiJH_kXQ8M4Sk-0KUv8jyN5r9vpBBbPE&s=10" group-title="General" tvg-chno="35",CDN DEPORTES (720p) [Not 24/7]
-https://hls.tvabierta.net/hls/036.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Universal_Premiere.svg/1280px-Universal_Premiere.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="35",Universal Premiere 
+http://181.66.249.246:8000/play/a0dy/index.m3u8
 #EXTINF:-1 tvg-logo="https://grupomediosdelnorte.com/iptv/galaxia.png" group-title="Entertainment" tvg-chno="36",Galaxia TV (360p)
 http://186.33.0.57:8000/play/a05q/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="General" tvg-chno="37",Camu TV (480p) [Not 24/7]
