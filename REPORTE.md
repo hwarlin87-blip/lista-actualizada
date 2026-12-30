@@ -1,20 +1,24 @@
 # Reporte
 
-29/12/2026 19:57 UTC
+30/12/2026 03:05 UTC
 
 - Canales: 274
-- Funcionando: 177
-- Sin confirmar: 4
-- Cambiados: 1
-- Caídos sin reemplazo: 92
+- Funcionando: 175
+- Sin confirmar: 3
+- Cambiados: 3
+- Caídos sin reemplazo: 93
 
 ## Cambiados
 
+- Ame 47
 - La Voz de Maria (720p)
+- Tele Antillas (1080p)
 
 ## Sin reemplazo
 
+- RNN 27
 - Disney Channel Latin America Panregional HD (1080p)
+- Enntivision (1080p) [Not 24/7]
 - Guaymate TV (720p) [Not 24/7]
 - Hilando Fino TV (1080p)
 - HTV Live (1080p) [Not 24/7]
@@ -28,7 +32,6 @@
 - Microvision 10 (720p) [Not 24/7]
 - Musavision (1080p)
 - Nexxo TV (720p) [Not 24/7]
-- Palmar TV [Not 24/7]
 - Pula TV (1080p) [Not 24/7]
 - Punta Cana TV (720p) [Not 24/7]
 - Punto TV Digital 40 [Geo-blocked]
@@ -39,9 +42,9 @@
 - Su Mundo TV (1080p) [Not 24/7]
 - Super7FM (720p)
 - Super Digital TV (1080p) [Not 24/7]
+- Super TV 55 (720p) [Geo-blocked]
 - Supremateve (720p) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
-- Telecanal 28 (1080p) [Not 24/7]
 - Telenews TV
 - Telerumba TV (720p) [Not 24/7]
 - Tom And Jerry (720p)
@@ -52,6 +55,7 @@
 - TV Canal Sur (1080p)
 - TV Cotui Canal 31 (1080p) [Not 24/7]
 - TV Daja (1080p) [Not 24/7]
+- TV Ã‰xitos (720p)
 - TV Montana Canal 10 (1080p) [Not 24/7]
 - TVN24 (720p)
 - Vallevision Canal 10 (720p) [Not 24/7]
@@ -90,7 +94,6 @@
 - Naranja TV | DO
 - Nitida TV | DO
 - Peravia Vision | DO
-- Ready TV | DO
 - Resplandor Vision | DO
 - Romana TV | DO
 - RYE TV | DO

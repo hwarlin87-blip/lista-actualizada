@@ -50,7 +50,7 @@ https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="General" tvg-chno="25",Luna TV 
 https://stream.lunatv.do/hls/prueba.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="General" tvg-chno="26",Ame 47 
-https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
+http://190.97.251.144:8000/play/a0l5/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSrYxu3rj-wa2XUnpD8VCcuzzZ4Q5qIs6U_MOe_XMzsg&s=10" group-title="News" tvg-chno="27",RNN 27
 https://live.obitv.com.do/canal27/hls/1_2/index.m3u8?tkn=1083493132
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/86/TNT_Series.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Shop" tvg-chno="28",TNT Series HD
@@ -200,7 +200,7 @@ https://micanal.ovh/livestreams/544.EP3QGO4KPL66.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/208429.png" group-title="Religious" tvg-chno="100",La Voz de Jesus HD (720p)
 https://live20.bozztv.com/giatvplayout7/giatv-208429/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Zv8CxZX.png" group-title="Religious" tvg-chno="101",La Voz de Maria (720p)
-https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
+http://45.5.118.136:8888/play/a0oi/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DKDFpHt.png" group-title="Music" tvg-chno="102",La Voz del Tropico (480p) [Geo-blocked]
 https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg" group-title="General" tvg-chno="103",Laguna TV (1080p) [Not 24/7]
@@ -318,7 +318,7 @@ https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/C8dSJM7.png" group-title="Undefined" tvg-chno="159",TDN Medios (720p) [Not 24/7]
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="General" tvg-chno="160",Tele Antillas (1080p)
-http://45.171.108.253:8888/TELEANTILLAS/index.m3u8
+http://200.59.191.177:8000/play/a0mi/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg" group-title="General" tvg-chno="161",Tele Dajabon TV (720p) [Not 24/7]
 https://tuvideoonline.com.ar:3599/live/tvdajabonlive.m3u8
 #EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/teledominicana.png" group-title="Music" tvg-chno="162",Tele Dominicana TV (720p)
