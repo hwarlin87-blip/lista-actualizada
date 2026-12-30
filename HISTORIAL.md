@@ -1,5 +1,24 @@
 # Historial
 
+## 30/12/2026 09:43 AM
+
+Funcionando: 184 · Sin confirmar: 3 · Cambiados: 14 · Caídos sin reemplazo: 73
+
+- Guaymate TV (720p) [Not 24/7]
+- HTV Live (1080p) [Not 24/7]
+- La Voz de Jesus HD (720p)
+- Larivision TV
+- Nexxo TV (720p) [Not 24/7]
+- Super7FM (720p)
+- Super Digital TV (1080p) [Not 24/7]
+- Telenews TV
+- Tom And Jerry (720p)
+- Tu Musica HD (1080p) [Not 24/7]
+- Turismo RDTV (720p)
+- TV Cotui Canal 31 (1080p) [Not 24/7]
+- TV Montana Canal 10 (1080p) [Not 24/7]
+- Villa Altagracia TV (1080p) [Not 24/7]
+
 ## 29/12/2026 11:13 PM
 
 Funcionando: 180 · Sin confirmar: 3 · Cambiados: 0 · Caídos sin reemplazo: 91

@@ -1,57 +1,58 @@
 # Reporte
 
-30/12/2026 03:13 UTC
+30/12/2026 13:43 UTC
 
 - Canales: 274
-- Funcionando: 180
+- Funcionando: 184
 - Sin confirmar: 3
-- Cambiados: 0
-- Caídos sin reemplazo: 91
+- Cambiados: 14
+- Caídos sin reemplazo: 73
+
+## Cambiados
+
+- Guaymate TV (720p) [Not 24/7]
+- HTV Live (1080p) [Not 24/7]
+- La Voz de Jesus HD (720p)
+- Larivision TV
+- Nexxo TV (720p) [Not 24/7]
+- Super7FM (720p)
+- Super Digital TV (1080p) [Not 24/7]
+- Telenews TV
+- Tom And Jerry (720p)
+- Tu Musica HD (1080p) [Not 24/7]
+- Turismo RDTV (720p)
+- TV Cotui Canal 31 (1080p) [Not 24/7]
+- TV Montana Canal 10 (1080p) [Not 24/7]
+- Villa Altagracia TV (1080p) [Not 24/7]
 
 ## Sin reemplazo
 
+- Teleuniverso 29
 - Disney Channel Latin America Panregional HD (1080p)
-- Guaymate TV (720p) [Not 24/7]
 - Hilando Fino TV (1080p)
-- HTV Live (1080p) [Not 24/7]
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
 - LA MIA TV (720p) [Geo-blocked]
 - La Sultana del Este TV (720p) [Not 24/7]
-- La Voz de Jesus HD (720p)
-- Larivision TV
 - Luz Divina TV [Not 24/7]
-- Microvision 10 (720p) [Not 24/7]
 - Musavision (1080p)
-- Nexxo TV (720p) [Not 24/7]
 - Pula TV (1080p) [Not 24/7]
-- Punta Cana TV (720p) [Not 24/7]
 - Punto TV Digital 40 [Geo-blocked]
 - Red Social Codi TV (720p) [Not 24/7]
 - Senales TV
 - Sima Vision TV (720p)
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
-- Super7FM (720p)
-- Super Digital TV (1080p) [Not 24/7]
-- Super TV 55 (720p) [Geo-blocked]
 - Supremateve (720p) [Not 24/7]
+- Tele Ola 44 (576i) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
-- Telenews TV
 - Telerumba TV (720p) [Not 24/7]
-- Tom And Jerry (720p)
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
-- Tu Musica HD (1080p) [Not 24/7]
-- Turismo RDTV (720p)
 - TV Canal Sur (1080p)
-- TV Cotui Canal 31 (1080p) [Not 24/7]
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
-- TV Montana Canal 10 (1080p) [Not 24/7]
 - TVN24 (720p)
-- Vallevision Canal 10 (720p) [Not 24/7]
-- Villa Altagracia TV (1080p) [Not 24/7]
 - Zinc Nombre TV (720p) [Not 24/7]
 - Rewind TV âœª | CL
 - Elias PiÃ±a TV âœª | DO
@@ -81,7 +82,6 @@
 - Guaymate TV | DO
 - Hilando Fino | DO
 - Megavision | DO
-- Microvision | DO
 - Musavision | DO
 - Naranja TV | DO
 - Nitida TV | DO
@@ -98,6 +98,5 @@
 - Television A1 | DO
 - TV Cotui | DO
 - TV MontaÃ±a | DO
-- VallevisiÃ³n | DO
 - Vegavision Canal 18 | DO
 - Yunavision | DO
