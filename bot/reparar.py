@@ -81,7 +81,7 @@ def main():
         if e != "caido":
             continue
         k = clave(c["nombre"])
-        opciones = [o for o in reserva.get(k, []) if k and o["url"] not in malos][:25]
+        opciones = list({o["url"]: o for o in reserva.get(k, []) if k and o["url"] not in malos}.values())[:25]
         for o in opciones:
             if probar(o["url"]) == "ok":
                 c["url"] = o["url"]
