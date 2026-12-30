@@ -71,7 +71,7 @@ https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 http://181.66.249.246:8000/play/a0dy/index.m3u8
 #EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-PREMIUM.png" tvg-chno="36",Cine Premiun
 http://186.33.0.57:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="General" tvg-chno="37",Camu TV (480p) [Not 24/7]
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/1cc394c59ca5710d95eb6549b52506888ab4caf25d70ed2ef013172a3e225acd.png" group-title="General" tvg-chno="37",Cindie
 https://aka-live1050.delivery.roku.com/c654b2e4-c38f-4e75-aeaa-6f33e3782f39/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/ESPN_logos.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="General" tvg-chno="38",ESPN MX
 http://38.236.104.167:51002/play/a0fz/index.m3u8
