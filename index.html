@@ -1,0 +1,236 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mis canales</title>
+<meta name="claude:search" content="Buscador de canales para listas M3U y M3U8. Se cargan archivos o se pega texto, se escribe el nombre de un canal y se copia su enlace.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Una columna: buscador, carga de listas, resultados */
+:root{--bg:#eef2f4;--card:#fff;--fg:#14232b;--mute:#566872;--line:#cfd9de;--accent:#00695f;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f171b;--card:#18242a;--fg:#e6eef1;--mute:#9db0b9;--line:#2d3d45;--accent:#4fd1bd;--on:#06221e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f171b;--card:#18242a;--fg:#e6eef1;--mute:#9db0b9;--line:#2d3d45;--accent:#4fd1bd;--on:#06221e;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+h2{margin:8px 0 0;font-size:1.15rem;overflow-wrap:anywhere}
+.card select{width:auto;margin:0;padding:8px}
+button.blue{background:#1d5fd1;border-color:#1d5fd1;color:#fff}
+button.red{background:#b3261e;border-color:#b3261e;color:#fff}
+.ok{color:#1b8a3a;font-weight:700}.meh{color:#b26a00;font-weight:700}
+.bad{color:#c62828;font-weight:700}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+#stats div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--mute)}
+#stats b{display:block;font-size:1.5rem;color:var(--fg);font-variant-numeric:tabular-nums}
+.badge{display:inline-block;background:var(--accent);color:var(--on);border-radius:99px;padding:2px 10px;font-size:.85rem;font-weight:700}
+.card .row button:first-child{flex:1}
+main{max-width:820px;margin:auto;padding-block:20px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{margin:0 0 4px;font-size:1.6rem}p{margin:4px 0;color:var(--mute)}
+input[type=search],input[type=date],select,textarea{box-sizing:border-box;width:100%;padding:12px;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;margin-top:10px}
+button,.file{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--on);cursor:pointer}
+button.alt{background:transparent;color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file:focus-within,button:focus-visible{outline:3px solid var(--fg)}
+ul{list-style:none;padding:0;margin:8px 0}
+li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+li div{flex:1;min-width:0}li small{display:block;color:var(--mute);overflow-wrap:anywhere;user-select:all}
+details{margin-top:12px}summary{cursor:pointer;color:var(--accent)}
+</style>
+<main>
+<h1>Mis canales</h1>
+<p>Cada lista se guarda aparte. Busca un canal en todas o abre una para editarla.</p>
+<div id="stats"></div>
+<input type="search" id="ql" placeholder="Buscar lista, ej. Diciembre" aria-label="Buscar lista">
+<input type="search" id="q" placeholder="Buscar canal, ej. Azteca Guate" aria-label="Buscar canal">
+<details id="addbox"><summary>+ Añadir lista</summary>
+<input type="search" id="ln" placeholder="Nombre de la lista, ej. Diciembre 2026" aria-label="Nombre de la lista">
+<label><p>Vence el (opcional)</p><input type="date" id="ex"></label>
+<div class="row"><label class="file">Cargar archivos<input type="file" id="f" multiple></label></div>
+<div id="web" hidden><input type="search" id="url" placeholder="O pega un enlace .m3u o .m3u8" aria-label="Enlace"><input type="search" id="nom" placeholder="Nombre del canal (si es uno solo)" aria-label="Nombre del canal"><div class="row"><button id="load">Cargar enlace</button></div></div>
+<textarea id="t" rows="4" placeholder="O pega el texto de la lista" aria-label="Texto de la lista"></textarea><div class="row"><button id="add">Agregar texto</button></div>
+</details>
+<div id="head" hidden><div class="row"><button class="alt" id="back">← Mis listas</button></div><h2 id="title"></h2>
+<input type="search" id="new" aria-label="Nombre de la lista abierta">
+<label><p>Vence el</p><input type="date" id="nex"></label>
+<div class="row"><button id="ok">Guardar cambios</button></div></div>
+<select id="g" aria-label="Grupo" hidden></select>
+<div class="row" id="bak" hidden><button id="backup">💾 Guardar copia en mi PC</button><label class="file">Restaurar copia<input type="file" id="rf" accept=".json"></label></div>
+<p id="st" role="status"></p>
+<div id="chk" hidden><div class="row"><button id="run">Comprobar canales</button><button class="red" id="dead" hidden></button></div>
+<select id="fs" aria-label="Estado"><option value="">Todos los estados</option><option value="on">Online</option><option value="off">Caídos</option><option value="unk">Sin confirmar</option><option value="none">Sin comprobar</option></select></div>
+<div id="cards"></div>
+<ul id="list"></ul>
+<button class="alt" id="more" hidden>Ver más</button>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let all=[],limit=50,db=null,cur='';
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+// corrige acentos dañados (GuatevisiÃ³n)
+function fix(s){if(!/[ÃÂ]/.test(s))return s;try{return new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(s,c=>{if(c.charCodeAt(0)>255)throw 0;return c.charCodeAt(0)}))}catch(e){return s}}
+function parse(text,file){
+  const lines=text.split(/\r?\n/).map(l=>l.trim()),base=file.replace(/\.m3u8?$/i,''),out=[];
+  // un m3u8 de video (segmentos o calidades) es un solo canal
+  if(lines.some(l=>/^#EXT-X-(TARGETDURATION|STREAM-INF)/.test(l))){
+    const u=lines.find(l=>/^https?:\/\//i.test(l));return u?[{n:base,g:'',u}]:[];}
+  let n='',g='';
+  for(const l of lines){
+    if(l.startsWith('#EXTINF')){const m=l.match(/^#EXTINF:(?:[^,"]|"[^"]*")*,(.*)$/);n=fix(m?m[1].trim():'');g=fix((l.match(/group-title="([^"]*)"/)||[])[1]||'');}
+    else if(/^[a-z][a-z0-9+.-]*:\/\//i.test(l)){out.push({n:n||base,g,u:l});n=g='';}
+  }
+  return out;
+}
+const NONE='Sin nombre',lname=c=>c.l||NONE,key=c=>lname(c)+'|'+c.n+'|'+c.u;
+function merge(items){const seen=new Set(all.map(key));let k=0;for(const c of items)if(!seen.has(key(c))){seen.add(key(c));all.push(c);k++}return k}
+function open(){return new Promise(r=>{try{const q=indexedDB.open('canales',1);q.onupgradeneeded=()=>q.result.createObjectStore('s');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}})}
+function save(){return new Promise(r=>{try{const tx=db.transaction('s','readwrite');tx.objectStore('s').put(all,'all');tx.oncomplete=()=>r(true);tx.onerror=tx.onabort=()=>r(false)}catch(e){r(false)}})}
+const hoy=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+const fecha=d=>d.split('-').reverse().join('/');
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+// pide un segundo toque antes de borrar
+function sure(label,fn){const b=el('button',label,'red');let armed=false;b.onclick=()=>{if(armed)return fn();armed=true;b.textContent='Toca otra vez';setTimeout(()=>{armed=false;b.textContent=label},3000)};return b}
+async function commit(msg){render();const ok=db&&await save();render(ok?msg:'No se pudo guardar en este navegador.')}
+function download(name,ext){
+  const txt='#EXTM3U\n'+all.filter(c=>lname(c)===name).map(c=>'#EXTINF:-1'+(c.g?' group-title="'+c.g.replace(/"/g,"'")+'"':'')+','+c.n+'\n'+c.u).join('\n')+'\n';
+  const a=el('a');a.href=URL.createObjectURL(new Blob([txt]));a.download=name.replace(/[\\/:*?"<>|]/g,'-')+'.'+ext;a.click();
+}
+function card(name,x){
+  const d=el('div','','card'),row=el('div','','row');
+  d.append(el('span',x.k+' canales','badge'),el('h2',name),el('p',x.t?'Actualizada '+new Date(x.t).toLocaleString('es-DO',{dateStyle:'short',timeStyle:'short'}):''));
+  if(x.d)d.append(el('p',(x.d<hoy()?'VENCIDA ':'Vence ')+fecha(x.d),x.d<hoy()?'bad':''));
+  const e=el('button','✏️ Editar');e.onclick=()=>{stop();cur=name;$('g').value='';$('q').value='';$('new').value=name;$('nex').value=x.d;limit=50;render()};
+  row.append(e);
+  if(true){const f=el('select');f.setAttribute('aria-label','Formato');f.append(new Option('m3u8'),new Option('m3u'));const g=el('button','💾 Descargar','blue');g.onclick=()=>download(name,f.value);row.append(f,g)}
+  row.append(sure('🗑️ Borrar',()=>{all=all.filter(c=>lname(c)!==name);commit('Lista borrada.')}));
+  d.append(row);return d;
+}
+const EST={on:['● Online','ok'],off:['● Caído','bad'],unk:['● Sin confirmar','meh']};
+async function probe(u){
+  if(!/^https?:/i.test(u))return 'unk';
+  if(location.protocol==='https:'&&/^http:/i.test(u))return 'unk';
+  const ac=new AbortController(),t=setTimeout(()=>ac.abort(),10000);
+  try{
+    const r=await fetch(u,{signal:ac.signal,cache:'no-store'});
+    if(!r.ok)return [401,403,429].includes(r.status)?'unk':'off';
+    if(!r.body)return 'off';
+    const {value}=await r.body.getReader().read();
+    if(!value||!value.length)return 'off';
+    const head=new TextDecoder().decode(value.slice(0,500)).trim();
+    return /^<(!doctype|html)/i.test(head)?'off':'on';
+  }catch(e){
+    if(ac.signal.aborted)return 'off';
+    // el servidor puede no permitir lectura desde el navegador: solo se sabe si responde
+    try{await fetch(u,{mode:'no-cors',signal:ac.signal,cache:'no-store'});return 'unk'}catch(x){return 'off'}
+  }finally{clearTimeout(t);ac.abort()}
+}
+let running=false,shown=[],progress='',armedDead=false;
+let runId=0,checked=[];
+function report(start){running=false;progress='';runId++;
+  commit(start+checked.length+' comprobados: '+['on','off','unk'].map((k,i)=>checked.filter(c=>c.s===k).length+' '+['online','caídos','sin confirmar'][i]).join(', ')+'.')}
+// al cambiar de búsqueda o de lista se detiene la comprobación anterior
+function stop(){if(running)report('Detenido. ')}
+$('run').onclick=async()=>{
+  if(running)return stop();
+  const queue=shown.slice(),total=queue.length,id=++runId;let next=0,last=0;running=true;checked=[];
+  const worker=async()=>{while(id===runId&&next<total){const c=queue[next++],r=await probe(c.u);if(id!==runId)return;c.s=r;checked.push(c);progress='Comprobando '+checked.length+' de '+total+'.';
+    if(Date.now()-last>1500){last=Date.now();render()}}};
+  progress='Comprobando 0 de '+total+'.';render();
+  await Promise.all(Array.from({length:6},worker));
+  if(id===runId)report('Listo. ');
+};
+$('dead').onclick=()=>{
+  if(!armedDead){armedDead=true;render();setTimeout(()=>{armedDead=false;render()},3000);return}
+  armedDead=false;const gone=new Set(shown.filter(c=>c.s==='off'));all=all.filter(c=>!gone.has(c));$('fs').value='';commit(gone.size+' canales caídos quitados.');
+};
+function item(c){
+  const li=el('li'),d=el('div'),s=el('small',c.u),b=el('button','Copiar');
+  d.append(el('strong',c.n),el('p',[cur?'':lname(c),c.g].filter(Boolean).join(' · ')),s);
+  if(EST[c.s])d.append(el('span',EST[c.s][0],EST[c.s][1]));
+  b.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(s);b.textContent='Seleccionado'};try{navigator.clipboard.writeText(c.u).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)},sel)}catch(e){sel()}};
+  li.append(d,b);
+  if(cur){const m=el('button','Cambiar','alt');m.onclick=()=>{
+    const f=el('li'),box=el('div'),n=el('input'),u=el('input'),ok=el('button','Guardar'),no=el('button','Cancelar','alt'),row=el('div','','row');
+    for(const [i,v,t] of [[n,c.n,'Nombre del canal'],[u,c.u,'Enlace del canal']]){i.type='search';i.value=v;i.setAttribute('aria-label',t)}
+    ok.onclick=()=>{f.remove();if(u.value.trim()!==c.u)delete c.s;c.n=n.value.trim()||c.n;c.u=u.value.trim()||c.u;c.t=Date.now();commit('Canal actualizado.')};
+    no.onclick=()=>{f.remove();render()};row.append(ok,no);box.append(n,u,row);f.append(box);li.replaceWith(f)};
+    li.append(m)}
+  if(cur)li.append(sure('Quitar',()=>{all=all.filter(x=>x!==c);commit('Canal quitado.')}));
+  return li;
+}
+function render(msg){
+  const m=new Map();
+  for(const c of all){const x=m.get(lname(c))||{k:0,d:'',t:0};x.k++;x.d=c.d||x.d;x.t=Math.max(x.t,c.t||0);m.set(lname(c),x)}
+  if(cur&&!m.has(cur))cur='';
+  const words=norm($('q').value).split(/\s+/).filter(Boolean),chans=cur||words.length;
+  const groups=[...new Set(all.filter(c=>cur&&lname(c)===cur).map(c=>c.g).filter(Boolean))].sort(),sel=$('g').value;
+  $('g').replaceChildren(new Option('Todos los grupos',''),...groups.map(x=>new Option(x,x)));
+  $('g').value=groups.includes(sel)?sel:'';$('g').hidden=!groups.length;
+  const g=$('g').value;
+  const hit=chans?all.filter(c=>(!cur||lname(c)===cur)&&(!g||c.g===g)&&words.every(w=>norm(c.n+' '+c.g).includes(w))):[];
+  shown=hit;
+  const est=$('fs').value,view=hit.filter(c=>!est||(c.s||'none')===est),off=hit.filter(c=>c.s==='off').length;
+  $('chk').hidden=!chans;$('run').hidden=false;
+  $('run').textContent=running?'Detener':'Comprobar '+hit.length+' canales';
+  $('dead').hidden=false||running||!off;$('dead').textContent=armedDead?'Toca otra vez':'Quitar '+off+' caídos';
+  $('head').hidden=!cur;$('title').textContent=cur;$('addbox').hidden=!!cur;
+  $('ql').hidden=!!chans;$('stats').hidden=!!chans;
+  $('stats').replaceChildren(...[['Listas',m.size],['Canales',all.length],['Grupos',new Set(all.map(c=>c.g).filter(Boolean)).size]].map(([t,n])=>{const d=el('div',t);d.prepend(el('b',String(n)));return d}));
+  $('cards').replaceChildren(...(chans?[]:[...m].filter(([n])=>norm(n).includes(norm($('ql').value))).sort((a,b)=>b[1].t-a[1].t).map(([n,x])=>card(n,x))));
+  if(!$('list').querySelector('input'))$('list').replaceChildren(...view.slice(0,limit).map(item));
+  $('more').hidden=view.length<=limit;
+  $('st').textContent=progress?progress:(typeof msg==='string'?msg+' ':'')+(chans?hit.length+' canales':m.size?m.size+' listas, '+all.length+' canales':'Aún no hay listas. Toca "+ Añadir lista".');
+}
+async function add(items){
+  if(!items.length)return render('No encontré canales.');
+  const name=$('ln').value.trim(),ex=$('ex').value,now=Date.now();
+  for(const c of items){c.l=name||c.l||NONE;c.d=ex;c.t=now}
+  const k=merge(items);$('ln').value=$('ex').value='';$('addbox').open=false;
+  commit(k+' canales agregados.');
+}
+$('f').onchange=async e=>{const items=[];for(const f of e.target.files)for(const c of parse(await f.text(),f.name)){c.l=f.name.replace(/\.(m3u8?|txt)$/i,'');items.push(c)}e.target.value='';add(items)};
+$('add').onclick=()=>{add(parse($('t').value,'Canal'));$('t').value=''};
+// cargar por enlace: solo funciona al abrir el archivo en la PC
+$('web').hidden=false;
+$('load').onclick=async()=>{
+  const u=$('url').value.trim();if(!/^https?:\/\//i.test(u))return render('Escribe un enlace que empiece con http.');
+  const src=u.replace(/^https:\/\/github\.com\/([^\/]+\/[^\/]+)\/blob\//,'https://raw.githubusercontent.com/$1/');
+  const name=$('nom').value.trim(),file=u.split(/[?#]/)[0].split('/').pop()||'Canal';
+  render('Cargando...');
+  let text=null;try{const r=await fetch(src);if(r.ok)text=await r.text()}catch(e){}
+  if(text!==null&&!/#EXT(M3U|INF)/.test(text))return render('Ese enlace no es una lista M3U.');
+  let items;
+  if(text===null){
+    if(!name)return render('No se pudo leer el enlace. Si es un solo canal, escribe su nombre y vuelve a tocar Cargar enlace. Si es una lista, descárgala y usa Cargar archivos.');
+    items=[{n:name,g:'',u}];
+  }else if(/#EXT-X-(TARGETDURATION|STREAM-INF)/.test(text))items=[{n:name||file.replace(/\.m3u8?$/i,''),g:'',u}];
+  else items=parse(text,file);
+  $('url').value=$('nom').value='';add(items);
+};
+$('q').oninput=()=>{stop();limit=50;render()};
+$('ql').oninput=()=>render();
+$('fs').onchange=()=>{limit=50;render()};
+$('g').onchange=()=>{stop();limit=50;render()};
+$('bak').hidden=false;$('backup').hidden=false;
+$('backup').onclick=()=>{
+  if(!all.length)return render('No hay canales para guardar.');
+  const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(all)]));a.download='Copia mis canales '+hoy()+'.json';a.click();
+  render('Copia creada. Búscala en Descargas.');
+};
+$('rf').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;let data=null;
+  try{data=JSON.parse(await f.text())}catch(x){}
+  e.target.value='';
+  if(!Array.isArray(data)||!data.every(c=>c&&typeof c.n==='string'&&typeof c.u==='string'))return render('Ese archivo no es una copia de Mis canales.');
+  const st=new Map(data.map(c=>[key(c),c.s]));for(const c of all)if(st.get(key(c)))c.s=st.get(key(c));
+  commit(merge(data)+' canales restaurados.');
+};
+$('more').onclick=()=>{limit+=50;render()};
+$('back').onclick=()=>{stop();cur='';$('q').value='';render()};
+$('ok').onclick=()=>{
+  const name=$('new').value.trim()||cur,ex=$('nex').value;
+  for(const c of all)if(lname(c)===cur){c.l=name;c.d=ex;c.t=Date.now()}
+  cur=name;commit('Cambios guardados.');
+};
+render();
+open().then(d=>{db=d;if(!d)return;try{const q=d.transaction('s').objectStore('s').get('all');q.onsuccess=()=>{merge(q.result||[]);render()}}catch(e){}});
+</script>
