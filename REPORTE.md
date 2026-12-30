@@ -1,24 +1,16 @@
 # Reporte
 
-30/12/2026 03:05 UTC
+30/12/2026 03:13 UTC
 
 - Canales: 274
-- Funcionando: 175
+- Funcionando: 180
 - Sin confirmar: 3
-- Cambiados: 3
-- Caídos sin reemplazo: 93
-
-## Cambiados
-
-- Ame 47
-- La Voz de Maria (720p)
-- Tele Antillas (1080p)
+- Cambiados: 0
+- Caídos sin reemplazo: 91
 
 ## Sin reemplazo
 
-- RNN 27
 - Disney Channel Latin America Panregional HD (1080p)
-- Enntivision (1080p) [Not 24/7]
 - Guaymate TV (720p) [Not 24/7]
 - Hilando Fino TV (1080p)
 - HTV Live (1080p) [Not 24/7]
