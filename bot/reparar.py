@@ -1,7 +1,7 @@
 """Comprueba actualizados.m3u y cambia los enlaces caídos por otros de respaldos/."""
 import glob, re, unicodedata, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 def leer(ruta):
     canales, info, extra = [], None, []
@@ -45,6 +45,22 @@ def probar(url):
         except Exception:
             pass
     return "caido"
+
+def historial(estados, cambiados, sin_reemplazo):
+    """Agrega esta ejecución arriba de HISTORIAL.md (guarda las últimas 120)."""
+    ahora = datetime.now(timezone(timedelta(hours=-4)))  # República Dominicana
+    entrada = (f"## {ahora:%d/%m/%Y %I:%M %p}\n\n"
+               f"Funcionando: {estados.count('ok')} · Sin confirmar: {estados.count('duda')} · "
+               f"Cambiados: {len(cambiados)} · Caídos sin reemplazo: {len(sin_reemplazo)}\n\n")
+    if cambiados:
+        entrada += "".join(f"- {n}\n" for n in cambiados) + "\n"
+    try:
+        previo = open("HISTORIAL.md", encoding="utf-8").read()
+    except FileNotFoundError:
+        previo = ""
+    entradas = [entrada] + ["## " + e for e in previo.split("\n## ")[1:]]
+    with open("HISTORIAL.md", "w", encoding="utf-8") as f:
+        f.write("# Historial\n\n" + "\n".join(e.rstrip() + "\n" for e in entradas[:120]))
 
 def main():
     principal = leer("actualizados.m3u")
@@ -92,6 +108,7 @@ def main():
         for titulo, nombres in (("Cambiados", cambiados), ("Sin reemplazo", sin_reemplazo)):
             if nombres:
                 f.write(f"\n## {titulo}\n\n" + "".join(f"- {n}\n" for n in nombres))
+    historial(estados, cambiados, sin_reemplazo)
 
 if __name__ == "__main__":
     main()
