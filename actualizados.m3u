@@ -71,7 +71,7 @@ https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 http://181.66.249.246:8000/play/a0dy/index.m3u8
 #EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-PREMIUM.png" tvg-chno="36",Cine Premiun
 http://186.33.0.57:8000/play/a05q/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/1cc394c59ca5710d95eb6549b52506888ab4caf25d70ed2ef013172a3e225acd.png" group-title="General" tvg-chno="37",Cindie
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/1cc394c59ca5710d95eb6549b52506888ab4caf25d70ed2ef013172a3e225acd.png" group-title="General" tvg-chno="37",Cindie Tv
 https://aka-live1050.delivery.roku.com/c654b2e4-c38f-4e75-aeaa-6f33e3782f39/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/ESPN_logos.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="General" tvg-chno="38",ESPN MX
 http://38.236.104.167:51002/play/a0fz/index.m3u8
@@ -79,13 +79,13 @@ http://38.236.104.167:51002/play/a0fz/index.m3u8
 http://45.5.118.152:8000/play/a04k/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Espn_3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="General" tvg-chno="40",ESPN 3 MX
 http://45.5.118.152:8000/play/a005/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uU01KHz.png" group-title="Religious" tvg-chno="41",Adoram TV (720p)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1280px-Telemundo_logo_2018.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Religious" tvg-chno="41",Telemundo internacional
 http://45.5.118.152:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Logotipo_de_TV_Azteca.svg/1280px-Logotipo_de_TV_Azteca.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="42",Tv Azteca
-http://nexusconnects.org:80/play/live.php?mac=00:1B:79:45:46:AC&stream=1091742&extension=ts&play_token=kBgG26eO8T
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JO5yuNC.png" group-title="General" tvg-chno="43",Canal DTV (720p)
+http://200.115.120.1:8000/play/ca015/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2020_Canal_DHE_logo.svg/1280px-2020_Canal_DHE_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="43",DHE
 http://45.5.118.152:8000/play/a02n/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/puOrL7B.jpg" group-title="Entertainment" tvg-chno="44",Multivision
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/MC_logo_2022.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entertainment" tvg-chno="44",MC
 http://45.5.118.152:8000/play/a03r/index.m3u8
 #EXTINF:-1 tvg-logo="https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png" group-title="General" tvg-chno="45",Canalda 26 HD [Not 24/7]
 https://canalda.rgradio.net:3084/live/canaldalive.m3u8
