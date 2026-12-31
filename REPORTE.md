@@ -1,33 +1,26 @@
 # Reporte
 
-31/12/2026 10:44 UTC
+31/12/2026 14:48 UTC
 
 - Canales: 274
-- Funcionando: 191
+- Funcionando: 197
 - Sin confirmar: 4
-- Cambiados: 2
-- Caídos sin reemplazo: 77
-
-## Cambiados
-
-- Tv Azteca
-- San Isidro TV (720p) [Not 24/7]
+- Cambiados: 0
+- Caídos sin reemplazo: 73
 
 ## Sin reemplazo
 
 - A3 Series
-- Cenovision HD (720p)
 - Disney Channel Latin America Panregional HD (1080p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
 - LA MIA TV (720p) [Geo-blocked]
 - La Sultana del Este TV (720p) [Not 24/7]
+- Linieros TV (480p) [Not 24/7]
 - Luz Divina TV [Not 24/7]
 - Mision ELTV (720p)
 - Musavision (1080p)
-- Notisur TV [Not 24/7]
-- Peravia Vision (480p) [Geo-blocked]
 - Pula TV (1080p) [Not 24/7]
 - Punto TV Digital 40 [Geo-blocked]
 - Red Social Codi TV (720p) [Not 24/7]
@@ -35,7 +28,6 @@
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
 - Supremateve (720p) [Not 24/7]
-- Tele Ola 44 (576i) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
@@ -43,8 +35,8 @@
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
 - TVN24 (720p)
+- TVO (720p) [Not 24/7]
 - Zinc Nombre TV (720p) [Not 24/7]
-- Zonavision TV [Not 24/7]
 - Rewind TV âœª | CL
 - Elias PiÃ±a TV âœª | DO
 - Hits 360 | DO
@@ -81,7 +73,6 @@
 - Romana TV | DO
 - RYE TV | DO
 - Sport Vision | DO
-- CromTV (1080p) [Not 24/7]
 - Tele Caribe | DO
 - Tele Oriental Digital | DO
 - Telecanal 28 | DO
