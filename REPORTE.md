@@ -1,16 +1,21 @@
 # Reporte
 
-31/12/2026 14:48 UTC
+31/12/2026 19:18 UTC
 
 - Canales: 274
-- Funcionando: 197
+- Funcionando: 195
 - Sin confirmar: 4
-- Cambiados: 0
-- Caídos sin reemplazo: 73
+- Cambiados: 1
+- Caídos sin reemplazo: 74
+
+## Cambiados
+
+- Atres Series
 
 ## Sin reemplazo
 
-- A3 Series
+- Cinevision 19
+- RNN 27
 - Disney Channel Latin America Panregional HD (1080p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
