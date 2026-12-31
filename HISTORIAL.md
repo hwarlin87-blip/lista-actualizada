@@ -1,5 +1,12 @@
 # Historial
 
+## 30/12/2026 10:37 PM
+
+Funcionando: 197 · Sin confirmar: 4 · Cambiados: 2 · Caídos sin reemplazo: 71
+
+- Cine Hispano
+- TV Canal Sur (1080p)
+
 ## 30/12/2026 10:19 AM
 
 Funcionando: 201 · Sin confirmar: 3 · Cambiados: 0 · Caídos sin reemplazo: 70

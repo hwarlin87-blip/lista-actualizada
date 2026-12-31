@@ -60,7 +60,7 @@ http://45.186.106.194:9999/play/a036/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XqQ3kCs.png" group-title="Entertainment" tvg-chno="30",Bellavision (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/rarter/images/0/04/Osoaoaoaoaosoaal.png/revision/latest?cb=20240430152413" group-title="General" tvg-chno="31",Cine Hispano
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/15.m3u8
+http://38.7.197.119:4000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="General" tvg-chno="32",Boca Chica TV (720p) [Not 24/7]
 https://cdnfox.hostlagarto.com/bocachicatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/CinecanalLA.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entertainment" tvg-chno="33",Cinecanal HD
@@ -388,7 +388,7 @@ https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/e2BXUdH.png" group-title="General" tvg-chno="194",TV 10 San Juan (720p) [Not 24/7]
 https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 #EXTINF:-1 group-title="Entertainment" tvg-logo="" tvg-chno="195",TV Canal Sur (1080p)
-https://streamtvs.tvcanalsur.com.do/hls/stream/index.m3u8
+https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sMF7JDm.png" group-title="General" tvg-chno="196",TV Cotui Canal 31 (1080p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png" group-title="General" tvg-chno="197",TV Daja (1080p) [Not 24/7]

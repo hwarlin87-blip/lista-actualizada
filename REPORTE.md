@@ -1,15 +1,21 @@
 # Reporte
 
-30/12/2026 14:19 UTC
+31/12/2026 02:37 UTC
 
 - Canales: 274
-- Funcionando: 201
-- Sin confirmar: 3
-- Cambiados: 0
-- Caídos sin reemplazo: 70
+- Funcionando: 197
+- Sin confirmar: 4
+- Cambiados: 2
+- Caídos sin reemplazo: 71
+
+## Cambiados
+
+- Cine Hispano
+- TV Canal Sur (1080p)
 
 ## Sin reemplazo
 
+- Cenovision HD (720p)
 - Disney Channel Latin America Panregional HD (1080p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
@@ -18,10 +24,10 @@
 - La Sultana del Este TV (720p) [Not 24/7]
 - Luz Divina TV [Not 24/7]
 - Musavision (1080p)
+- Notisur TV [Not 24/7]
 - Pula TV (1080p) [Not 24/7]
 - Punto TV Digital 40 [Geo-blocked]
 - Red Social Codi TV (720p) [Not 24/7]
-- Senales TV
 - Sima Vision TV (720p)
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
@@ -30,8 +36,8 @@
 - Telerumba TV (720p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
-- TV Canal Sur (1080p)
 - TV Daja (1080p) [Not 24/7]
+- TV Ã‰xitos (720p)
 - TVN24 (720p)
 - Zinc Nombre TV (720p) [Not 24/7]
 - Rewind TV âœª | CL
