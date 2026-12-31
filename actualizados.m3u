@@ -82,7 +82,7 @@ http://45.5.118.152:8000/play/a005/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1280px-Telemundo_logo_2018.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Religious" tvg-chno="41",Telemundo internacional
 http://45.5.118.152:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Logotipo_de_TV_Azteca.svg/1280px-Logotipo_de_TV_Azteca.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="42",Tv Azteca
-http://200.115.120.1:8000/play/ca015/index.m3u8
+http://179.0.104.255:8010/play/a04i/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2020_Canal_DHE_logo.svg/1280px-2020_Canal_DHE_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="43",DHE
 http://45.5.118.152:8000/play/a02n/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/MC_logo_2022.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entertainment" tvg-chno="44",MC
@@ -282,7 +282,7 @@ https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EXnsmhx.png" group-title="General" tvg-chno="141",Romana TV Canal 42 (480p)
 https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pwmJrsm.jpg" group-title="General" tvg-chno="142",San Isidro TV (720p) [Not 24/7]
-https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8
+http://177.10.184.60:8002/play/a017/index.m3u8
 #EXTINF:-1 tvg-logo="https://santacruztv8.com/assets/images/logo.png" group-title="General" tvg-chno="143",Santa Cruz TV (1080p) [Not 24/7]
 https://host.streamingnation.live/p/3345/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/10SUxGZ.png" group-title="General" tvg-chno="144",Santiago TV (720p) [Not 24/7]

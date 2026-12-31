@@ -1,5 +1,12 @@
 # Historial
 
+## 31/12/2026 06:44 AM
+
+Funcionando: 191 · Sin confirmar: 4 · Cambiados: 2 · Caídos sin reemplazo: 77
+
+- Tv Azteca
+- San Isidro TV (720p) [Not 24/7]
+
 ## 30/12/2026 10:37 PM
 
 Funcionando: 197 · Sin confirmar: 4 · Cambiados: 2 · Caídos sin reemplazo: 71
