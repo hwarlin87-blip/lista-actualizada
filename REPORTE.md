@@ -1,32 +1,27 @@
 # Reporte
 
-01/01/2027 08:11 UTC
+01/01/2027 16:38 UTC
 
 - Canales: 274
-- Funcionando: 193
-- Sin confirmar: 4
+- Funcionando: 196
+- Sin confirmar: 5
 - Cambiados: 0
-- Caídos sin reemplazo: 77
+- Caídos sin reemplazo: 73
 
 ## Sin reemplazo
 
 - Cinevision 19
-- RNN 27
+- Cenovision HD (720p)
 - Disney Channel Latin America Panregional HD (1080p)
 - Enntivision (1080p) [Not 24/7]
-- FarovisiÃ³n (720p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
 - LA MIA TV (720p) [Geo-blocked]
 - La Sultana del Este TV (720p) [Not 24/7]
 - Luz Divina TV [Not 24/7]
-- Mision ELTV (720p)
 - Musavision (1080p)
-- Notisur TV [Not 24/7]
-- Peravia Vision (480p) [Geo-blocked]
 - Pula TV (1080p) [Not 24/7]
-- Punto TV Digital 40 [Geo-blocked]
 - Red Social Codi TV (720p) [Not 24/7]
 - Sima Vision TV (720p)
 - Sistesur Canal 49 (1080p) [Not 24/7]
@@ -34,6 +29,7 @@
 - Supremateve (720p) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
+- Tenarenses TV (1080p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
 - TV 10 San Juan (720p) [Not 24/7]
