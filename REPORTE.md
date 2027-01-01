@@ -1,28 +1,29 @@
 # Reporte
 
-31/12/2026 19:18 UTC
+01/01/2027 02:59 UTC
 
 - Canales: 274
-- Funcionando: 195
-- Sin confirmar: 4
+- Funcionando: 193
+- Sin confirmar: 5
 - Cambiados: 1
-- Caídos sin reemplazo: 74
+- Caídos sin reemplazo: 75
 
 ## Cambiados
 
-- Atres Series
+- Ame 47
 
 ## Sin reemplazo
 
 - Cinevision 19
 - RNN 27
 - Disney Channel Latin America Panregional HD (1080p)
+- Enntivision (1080p) [Not 24/7]
+- FarovisiÃ³n (720p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
 - LA MIA TV (720p) [Geo-blocked]
 - La Sultana del Este TV (720p) [Not 24/7]
-- Linieros TV (480p) [Not 24/7]
 - Luz Divina TV [Not 24/7]
 - Mision ELTV (720p)
 - Musavision (1080p)
@@ -33,6 +34,7 @@
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
 - Supremateve (720p) [Not 24/7]
+- Tele Ola 44 (576i) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
@@ -40,7 +42,6 @@
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
 - TVN24 (720p)
-- TVO (720p) [Not 24/7]
 - Zinc Nombre TV (720p) [Not 24/7]
 - Rewind TV âœª | CL
 - Elias PiÃ±a TV âœª | DO
