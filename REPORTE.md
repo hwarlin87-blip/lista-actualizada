@@ -1,12 +1,17 @@
 # Reporte
 
-01/01/2027 21:31 UTC
+01/01/2027 21:48 UTC
 
 - Canales: 274
 - Funcionando: 198
 - Sin confirmar: 4
-- Cambiados: 0
+- Cambiados: 2
 - Caídos sin reemplazo: 72
+
+## Cambiados
+
+- Studio Universal Latin America (1080p) (estaba lento)
+- Universal TV Latin America (1080p) (estaba lento)
 
 ## Sin reemplazo
 
