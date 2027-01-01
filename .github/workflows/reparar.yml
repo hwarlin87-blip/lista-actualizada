@@ -1,7 +1,7 @@
 name: Reparar canales
 on:
   schedule:
-    - cron: '17 * * * *'   # intenta cada hora; corre si pasaron 4 horas
+    - cron: '17 * * * *'   # intenta cada hora; corre si pasaron 3 horas
   workflow_dispatch:
     inputs:
       canal:
@@ -22,7 +22,7 @@ jobs:
         id: toca
         run: |
           ultima=$(git log -1 --format=%ct --grep='Actualiza canales')
-          if [ "${{ github.event_name }}" = "schedule" ] && [ $(( $(date +%s) - ${ultima:-0} )) -lt 14400 ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ $(( $(date +%s) - ${ultima:-0} )) -lt 10800 ]; then
             echo "correr=no" >> "$GITHUB_OUTPUT"
           else
             echo "correr=si" >> "$GITHUB_OUTPUT"
