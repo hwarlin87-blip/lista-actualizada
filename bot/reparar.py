@@ -26,7 +26,7 @@ def clave(nombre):
     s = re.sub(r"\(\s*\d{3,4}[pi]\s*\)", " ", s)
     s = re.sub(r"^\s*\d{3,}\s+", "", s)
     s = re.sub(r"\b(fhd|uhd|hd|sd|4k)\b", " ", s)
-    return " ".join(re.findall(r"[a-z0-9+]+", s))
+    return "".join(re.findall(r"[a-z0-9+]+", s))  # "A3 Series" = "A3SERIES"
 
 def probar(url):
     """'ok', 'caido' o 'duda' (bloqueo: no se cambia)."""
