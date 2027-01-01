@@ -1,16 +1,12 @@
 # Reporte
 
-01/01/2027 02:59 UTC
+01/01/2027 08:11 UTC
 
 - Canales: 274
 - Funcionando: 193
-- Sin confirmar: 5
-- Cambiados: 1
-- Caídos sin reemplazo: 75
-
-## Cambiados
-
-- Ame 47
+- Sin confirmar: 4
+- Cambiados: 0
+- Caídos sin reemplazo: 77
 
 ## Sin reemplazo
 
@@ -27,6 +23,8 @@
 - Luz Divina TV [Not 24/7]
 - Mision ELTV (720p)
 - Musavision (1080p)
+- Notisur TV [Not 24/7]
+- Peravia Vision (480p) [Geo-blocked]
 - Pula TV (1080p) [Not 24/7]
 - Punto TV Digital 40 [Geo-blocked]
 - Red Social Codi TV (720p) [Not 24/7]
@@ -34,11 +32,11 @@
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
 - Supremateve (720p) [Not 24/7]
-- Tele Ola 44 (576i) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
+- TV 10 San Juan (720p) [Not 24/7]
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
 - TVN24 (720p)
