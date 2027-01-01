@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 * * * *'   # intenta cada hora; corre si pasaron 4 horas
   workflow_dispatch:
+    inputs:
+      canal:
+        description: 'Canal que se entrecorta (vacío = revisar todos)'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency: reparar
@@ -23,16 +28,22 @@ jobs:
             echo "correr=si" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.toca.outputs.correr == 'si'
+        env:
+          CANAL: ${{ inputs.canal }}
         run: python3 bot/reparar.py
       - name: Guardar cambios
         if: steps.toca.outputs.correr == 'si'
+        env:
+          CANAL: ${{ inputs.canal }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add actualizados.m3u
           if [ -f REPORTE.md ]; then git add REPORTE.md; fi
           if [ -f HISTORIAL.md ]; then git add HISTORIAL.md; fi
+          if [ -f descartados.txt ]; then git add descartados.txt; fi
           git diff --staged --quiet && exit 0
-          git commit -m "Actualiza canales [automático]"
+          if [ -n "$CANAL" ]; then MENSAJE="Cambia canal [manual]"; else MENSAJE="Actualiza canales [automático]"; fi
+          git commit -m "$MENSAJE"
           git pull --rebase
           git push
