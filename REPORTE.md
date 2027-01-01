@@ -1,19 +1,17 @@
 # Reporte
 
-01/01/2027 16:38 UTC
+01/01/2027 21:31 UTC
 
 - Canales: 274
-- Funcionando: 196
-- Sin confirmar: 5
+- Funcionando: 198
+- Sin confirmar: 4
 - Cambiados: 0
-- Caídos sin reemplazo: 73
+- Caídos sin reemplazo: 72
 
 ## Sin reemplazo
 
 - Cinevision 19
-- Cenovision HD (720p)
 - Disney Channel Latin America Panregional HD (1080p)
-- Enntivision (1080p) [Not 24/7]
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
@@ -32,6 +30,7 @@
 - Tenarenses TV (1080p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
+- Turismo RDTV (720p)
 - TV 10 San Juan (720p) [Not 24/7]
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
