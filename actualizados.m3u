@@ -8,7 +8,7 @@ http://45.186.106.194:9999/play/a023/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3AqCAji.png" group-title="General" tvg-chno="4",RTVD 4 
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/6O8jMOWeXAyamLOOHvOxYJmyG4IS8vHnmpp_yJzZ5CRVY-yCdPp6MgqKR0-8erTc-PRJ__LfE8jw681e1OoTPQ" group-title="News" tvg-chno="5",Telemicro
-http://179.60.224.196:8000/play/a0gu/index.m3u8
+http://168.228.44.241:9997/play/a03i/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Ol3CTJ3LFn-0plU0olc4Jfgts2lbwvsX5gsw3KkflA&s" group-title="News" tvg-chno="6",Canal 6 El Sol
 https://stream.canaldelsol.com/sol26/live_480.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="General" tvg-chno="7",Antena 7 (480p)
@@ -28,7 +28,7 @@ https://72.251.5.171:8443/live/telecentrocast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="General" tvg-chno="14",Canal Catorce (1080p)
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v3mkmZa.png" group-title="General" tvg-chno="15",Digital 15 (1080p)
-http://201.207.54.159:8000/play/a0cg/index.m3u8
+http://190.61.101.11:7050/play/a07l/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="General" tvg-chno="16",TCM
 http://38.137.192.250:8000/play/a021
 #EXTINF:-1 tvg-logo="https://atreseries.atresmedia.com/public/img/atreseries/apple-touch-icon-180x180.png" group-title="General" tvg-chno="17",Atres Series
@@ -306,7 +306,7 @@ https://appapi.sumundotv.com/api/stream-proxy/4pf8yy3WF1xp1_tQ6yUYRIsbwyLc3qxDRc
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TJEqwZo.png" group-title="Entertainment" tvg-chno="153",Super7FM (720p)
 https://stream.haislin.com/super7fm/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AZBamNi.png" group-title="Undefined" tvg-chno="154",Super Canal (1080p) [Not 24/7]
-https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
+https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg" group-title="General" tvg-chno="155",Super Digital TV (1080p) [Not 24/7]
 https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8
 #EXTINF:-1 tvg-logo="https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg" group-title="General" tvg-chno="156",Super TV 55 (720p) [Geo-blocked]
@@ -446,9 +446,9 @@ https://cloudflare.streamgato.us:3735/live/tumusicahdlive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/19_TV_Exitos.png" group-title="Sin grupo" tvg-chno="223",TV Exitos | DO
 https://vdo1.streamgato.us:3359/live/tvexitoslive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1055_Mega_Cine_TV.png" group-title="Sin grupo" tvg-chno="224",Mega Cine TV | DO
-https://cloudflare.streamgato.us:3125/live/megacinetvlive.m3u8?PlaylistM3UCL
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/486_Orbit_TV.png" group-title="Sin grupo" tvg-chno="225",Orbit TV | DO
-https://ss3.domint.net:3134/otv_str/orbittv/playlist.m3u8?PlaylistM3UCL
+https://edge.essastream.com/orbittv/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/861_Cielo_TV_Cristiana.png" group-title="Sin grupo" tvg-chno="226",Cielo TV Cristiana | DO
 https://5e149b9159444.streamlock.net/cielotv/smil:cielotv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/182_Jesus_TV.png" group-title="Sin grupo" tvg-chno="227",Jesus TV | DO
@@ -464,43 +464,43 @@ https://5790d294af2dc.streamlock.net:443/8090/8090/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/709_Acento_TV.png" group-title="Sin grupo" tvg-chno="232",Acento TV | DO
 http://acentotv01.streamprolive.com/hls/live.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/710_Ame.jpg" group-title="Sin grupo" tvg-chno="233",AmÃ© | DO
-https://ss9.domint.net:3040/ame_str/amecanal47/playlist.m3u8?PlaylistM3UCL
+http://38.65.174.245:8000/play/a0oh/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/711_Bajo_Techo_TV.jpg" group-title="Sin grupo" tvg-chno="234",Bajo Techo TV | DO
-https://cdn4.hostlagarto.com:8081/static/bajotechotv/playlist.m3u8?PlaylistM3UCL
+https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/712_Bonao_TV.jpg" group-title="Sin grupo" tvg-chno="235",Bonao TV | DO
-https://ss5.domint.net:3026/btv_str/bonao/playlist.m3u8?PlaylistM3UCL
+https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/717_Cibervision.jpg" group-title="Sin grupo" tvg-chno="236",Cibervision | DO
 http://108.175.14.125:1935/tdn/tdn/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/719_Entelevision.jpg" group-title="Sin grupo" tvg-chno="237",Entelevision | DO
-https://video.misistemareseller.com/entelevision/entelevision/playlist.m3u8?PlaylistM3UCL
+https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1315_Explosion_TV.png" group-title="Sin grupo" tvg-chno="238",Explosion TV | DO
 https://soportedvb.click:3035/live/explosiontvlive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/720_Farovision.png" group-title="Sin grupo" tvg-chno="239",Farovision | DO
-https://5790d294af2dc.streamlock.net/8100/8100/playlist.m3u8?PlaylistM3UCL
+https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/721_Fuego_TV.jpg" group-title="Sin grupo" tvg-chno="240",Fuego TV | DO
-https://video.misistemareseller.com/Fuegotv/Fuegotv/playlist.m3u8?PlaylistM3UCL
+https://streamunoapp.com:3553/live/cromtvlive.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/722_GDM.png" group-title="Sin grupo" tvg-chno="241",GDM | DO
 https://cm.hostlagarto.com:4445/gdmstudiotv/gdmstudiotv.myStream/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/723_GH_Television.jpg" group-title="Sin grupo" tvg-chno="242",GH Television | DO
-https://tv.ghtelevision.com:3018/live/ghtelevisionlive.m3u8?PlaylistM3UCL
+https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/724_Global_TV.png" group-title="Sin grupo" tvg-chno="243",Global TV | DO
 https://ss6.domint.net:3016/gtv_str/globalhd/manifest.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1011_Guaymate_TV.png" group-title="Sin grupo" tvg-chno="244",Guaymate TV | DO
-https://live20.bozztv.com/akamaissh101/ssh101/guaymatetv/playlist.m3u8?PlaylistM3UCL
+https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/725_Hilando_Fino.png" group-title="Sin grupo" tvg-chno="245",Hilando Fino | DO
 https://primary-out.iptv-global.net/HilandoFinoTV/ngrp:HilandoFinoTV_all/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/727_Megavision.png" group-title="Sin grupo" tvg-chno="246",Megavision | DO
-http://stream3.prostudionetwork.com:1943/megavision/MV/chunklist_w1925216201.m3u8?PlaylistM3UCL
+http://server3.prostudionetwork.com:1943/megavision/MV/chunklist_w1643488906.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/728_Microvision.jpg" group-title="Sin grupo" tvg-chno="247",Microvision | DO
 https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/729_Musavision.jpg" group-title="Sin grupo" tvg-chno="248",Musavision | DO
 https://cm.hostlagarto.com:4445/Musavisionhd/Musavisionhd/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/730_Naranja_TV.jpg" group-title="Sin grupo" tvg-chno="249",Naranja TV | DO
-https://cdn.streamingcpanel.com:3238/live/naranjatlive.m3u8?PlaylistM3UCL
+https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1140_Nitida_TV.png" group-title="Sin grupo" tvg-chno="250",Nitida TV | DO
-https://live.teledomdr.com:3131/live/nitidatvlive.m3u8?PlaylistM3UCL
+https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/731_Peravia_Vision.jpg" group-title="Sin grupo" tvg-chno="251",Peravia Vision | DO
-http://ss6.domint.net:2002/pvv_str/peravia/chunklist_w715033938.m3u8?PlaylistM3UCL
+https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/732_Ready_TV.png" group-title="Sin grupo" tvg-chno="252",Ready TV | DO
 https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/733_Resplandor_Vision.jpg" group-title="Sin grupo" tvg-chno="253",Resplandor Vision | DO
@@ -514,11 +514,11 @@ https://5b59c7a47236a.streamlock.net/sportvision35tv/sportvision35tv/manifest.m3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jk1lkOV.png" group-title="General" tvg-chno="257",CromTV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/844_Tele_Caribe.png" group-title="Sin grupo" tvg-chno="258",Tele Caribe | DO
-https://cloudflare.streamgato.us:3413/live/telecaribehdlive.m3u8?PlaylistM3UCL
+http://179.1.199.50:9000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/848_Tele_Oriental_Digital.png" group-title="Sin grupo" tvg-chno="259",Tele Oriental Digital | DO
 https://vdo1.streamgato.us:3592/live/teleorientaldigitallive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/740_Telecanal_28.jpg" group-title="Sin grupo" tvg-chno="260",Telecanal 28 | DO
-http://cm.hostlagarto.com:8081/Telecanal-28/telecanal.myStream/playlist.m3u8?PlaylistM3UCL
+https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/744_Telemilenio.png" group-title="Sin grupo" tvg-chno="261",Telemilenio | DO
 http://cm.hostlagarto.com:8081/Telemilenio/Telemilenio.myStream/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/748_Teleradio_America.jpg" group-title="Sin grupo" tvg-chno="262",Teleradio America | DO
@@ -542,8 +542,8 @@ https://cdn4.wind.do/streams/digital15/digital15_master.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/760_Vallevision.png" group-title="Sin grupo" tvg-chno="271",VallevisiÃ³n | DO
 https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/761_Vegavision_Canal_18.png" group-title="Sin grupo" tvg-chno="272",Vegavision Canal 18 | DO
-https://cdn4.hostlagarto.com:8081/static/canal18hd/playlist.m3u8?PlaylistM3UCL
+https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/762_Yunavision.jpg" group-title="Sin grupo" tvg-chno="273",Yunavision | DO
-https://hls.tvabierta.net/hls/009.m3u8
+https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/763_Zol_106_5_FM.jpg" group-title="Sin grupo" tvg-chno="274",Zol 106.5 FM | DO
 http://190.112.202.42:8000/play/a03a/index.m3u8

@@ -1,5 +1,31 @@
 # Historial
 
+## 01/01/2027 11:29 PM
+
+Funcionando: 188 · Sin confirmar: 6 · Cambiados: 21 · Caídos sin reemplazo: 61
+
+- Digital 15 (1080p)
+- Mega Cine TV | DO
+- Orbit TV | DO
+- AmÃ© | DO
+- Bajo Techo TV | DO
+- Bonao TV | DO
+- Entelevision | DO
+- Farovision | DO
+- Fuego TV | DO
+- GH Television | DO
+- Guaymate TV | DO
+- Megavision | DO
+- Naranja TV | DO
+- Nitida TV | DO
+- Peravia Vision | DO
+- Tele Caribe | DO
+- Telecanal 28 | DO
+- Vegavision Canal 18 | DO
+- Yunavision | DO
+- Telemicro (estaba lento)
+- Super Canal (1080p) [Not 24/7] (estaba lento)
+
 ## 01/01/2027 08:23 PM
 
 Funcionando: 191 · Sin confirmar: 4 · Cambiados: 1 · Caídos sin reemplazo: 78
