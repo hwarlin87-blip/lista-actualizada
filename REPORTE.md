@@ -1,27 +1,31 @@
 # Reporte
 
-01/01/2027 21:48 UTC
+02/01/2027 00:23 UTC
 
 - Canales: 274
-- Funcionando: 198
+- Funcionando: 191
 - Sin confirmar: 4
-- Cambiados: 2
-- Caídos sin reemplazo: 72
+- Cambiados: 1
+- Caídos sin reemplazo: 78
 
 ## Cambiados
 
-- Studio Universal Latin America (1080p) (estaba lento)
-- Universal TV Latin America (1080p) (estaba lento)
+- Telemicro
 
 ## Sin reemplazo
 
+- Digital 15 (1080p)
+- Alcarrizos TV (720p) [Not 24/7]
 - Cinevision 19
 - Disney Channel Latin America Panregional HD (1080p)
+- Gi Television (720p) [Not 24/7]
+- Global TV (720p)
 - Hilando Fino TV (1080p)
 - JARABACOA TV (1080p) [Not 24/7]
 - La Caleta TV (720p) [Not 24/7]
 - LA MIA TV (720p) [Geo-blocked]
 - La Sultana del Este TV (720p) [Not 24/7]
+- Laguna TV (1080p) [Not 24/7]
 - Luz Divina TV [Not 24/7]
 - Musavision (1080p)
 - Pula TV (1080p) [Not 24/7]
@@ -29,17 +33,18 @@
 - Sima Vision TV (720p)
 - Sistesur Canal 49 (1080p) [Not 24/7]
 - Su Mundo TV (1080p) [Not 24/7]
+- Super Digital TV (1080p) [Not 24/7]
 - Supremateve (720p) [Not 24/7]
 - Telealtura (1080p) [Not 24/7]
 - Telerumba TV (720p) [Not 24/7]
 - Tenarenses TV (1080p) [Not 24/7]
 - Tour Spot TV (1280p) [Not 24/7]
 - TRA 2 (576p)
-- Turismo RDTV (720p)
 - TV 10 San Juan (720p) [Not 24/7]
 - TV Daja (1080p) [Not 24/7]
 - TV Ã‰xitos (720p)
 - TVN24 (720p)
+- Villa Altagracia TV (1080p) [Not 24/7]
 - Zinc Nombre TV (720p) [Not 24/7]
 - Rewind TV âœª | CL
 - Elias PiÃ±a TV âœª | DO
