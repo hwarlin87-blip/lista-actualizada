@@ -22,11 +22,17 @@ def leer(ruta):
     return canales
 
 def clave(nombre):
+    """Nombre sin calidad, país (RD), número de lista ni la palabra "Canal"."""
     s = unicodedata.normalize("NFD", nombre).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"\[[^\]]*\]", " ", s)
-    s = re.sub(r"\(\s*\d{3,4}[pi]\s*\)", " ", s)
+    s = re.sub(r"\(\s*(\d{3,4}[pi]|rd|do|republica dominicana|opc[^)]*)\s*\)", " ", s)
     s = re.sub(r"^\s*\d{3,}\s+", "", s)
-    s = re.sub(r"\b(fhd|uhd|hd|sd|4k)\b", " ", s)
+    s = re.sub(r"\b(fhd|uhd|hd|sd|4k|1080p|720p|480p)\b", " ", s)
+    s = re.sub(r"^\s*rd\s+|\s*[-|]\s*(rd|do)\s*$|\s+rd\s*$", " ", s.strip())
+    s = re.sub(r"^\s*canal\s+(\d+)\s*\|\s*(.+)$", r"\2 \1", s.strip())  # "Canal 19 | X" = "X 19"
+    sin_canal = re.sub(r"\bcanal\b", " ", s)
+    if re.search(r"[a-z]", sin_canal):
+        s = sin_canal
     return "".join(re.findall(r"[a-z0-9+]+", s))  # "A3 Series" = "A3SERIES"
 
 def probar(url):
